@@ -10,8 +10,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@adaptabletools/adaptable": "24.1.0",
-    "ag-grid-enterprise": "36.3.0"
+    "@adaptabletools/adaptable": "~24.1.0",
+    "ag-grid-enterprise": "~36.3.0"
   },
   "devDependencies": {
     "vite": "^5.3.5"
